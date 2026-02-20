@@ -5,8 +5,6 @@ from selenium.webdriver.support import expected_conditions as ec
 from ReusableFunctions.CommonFunctions import ComFunctions as cF
 import Locators.locators as locators
 from faker import Faker
-from selenium.common.exceptions import NoSuchElementException
-from selenium.common.exceptions import StaleElementReferenceException
 from ReusableFunctions.Names import *
 
 

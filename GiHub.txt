@@ -1,0 +1,67 @@
+Create public repo on your github.
+
+Open Terminal / Command Prompt inside your project folder:
+git init
+git status
+
+Create a file named .gitignore and add:
+
+__pycache__/
+.env
+venv/
+.idea/
+.vscode/
+reports/
+allure-results/
+
+_______________
+Create README.md with this sample content:
+
+# Python BDD Automation Framework
+
+## Tech Stack
+- Python
+- Behave (BDD)
+- Selenium / Playwright (if used)
+- PyTest (optional)
+- GitHub
+
+## Project Structure
+- features: Gherkin feature files
+- steps: Step definitions
+- environment.py: Hooks
+
+## How to Run Tests
+pip install -r requirements.txt
+behave
+
+## Author
+Shashi Dhiman – QA Lead
+
+_______________________
+
+
+git add .
+git commit -m "Initial commit - Python BDD automation framework"
+
+
+7️⃣ Connect Local Project to GitHub Repo
+
+Copy the repo URL from GitHub, then run:
+
+git remote add origin https://github.com/<your-username>/python-bdd-automation.git
+git branch -M main
+git push -u origin main
+
+
+✔ Your code is now live on GitHub
+
+8️⃣ Verify on GitHub
+
+Refresh the repository page → you should see:
+
+features folder
+
+Step files
+
+README.md
